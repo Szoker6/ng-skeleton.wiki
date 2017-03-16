@@ -9,6 +9,9 @@ bootstrap to biblioteka, z gotowymi stylami css, która pozwala szybko ostylowa�
 ## Tablice:
 * Dodanie elementu do tablicy `this.nazwaTablicy.push(coDodajemy);`
 
+## Zmienne tekstowe:
+* Zmiana liter na duze: `this.zmienna.toUpperCase()`
+
 # Skróty klawiszowe:  
 * Alt+F12 - terminal w intellij  
 * szift+f6 zmiana nazwy wszystkiego(katalogi itp.)  
