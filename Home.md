@@ -13,7 +13,7 @@ bootstrap to biblioteka, z gotowymi stylami css, która pozwala szybko ostylowa�
 * Zmiana liter na duze: `this.zmienna.toUpperCase()`
 ## Zmienne
 *`*ngFor="let name of names;`-
-zmienna nazwa of nazwa tablicy (w konponencie)
+zmienna nazwa of nazwa tablicy (w konponencie)  
 `let i = index`- przypisanie liczb
 # Skróty klawiszowe:  
 * Alt+F12 - terminal w intellij  
