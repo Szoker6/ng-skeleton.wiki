@@ -5,6 +5,10 @@ npm run start - uruchamia aplikacje pod adesem http://localhost:8081
 bootstrap to biblioteka, z gotowymi stylami css, która pozwala szybko ostylować aplikację
 `[(ngModel])` łączy pole html typu `<input>` ze zmienna w klasie np. `<input [(ngModel)]="myNmber">`
 
+# TypeScript / JavaScript
+## Tablice:
+* Dodanie elementu do tablicy `this.nazwaTablicy.push(coDodajemy);`
+
 # Skróty klawiszowe:  
-Alt+F12 - terminal w intellij  
-szift+f6 zmiana nazwy wszystkiego(katalogi itp.)  
+* Alt+F12 - terminal w intellij  
+* szift+f6 zmiana nazwy wszystkiego(katalogi itp.)  
