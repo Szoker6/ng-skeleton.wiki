@@ -7,4 +7,4 @@ bootstrap to biblioteka, z gotowymi stylami css, która pozwala szybko ostylowa�
 
 Skróty klawiszowe:
 Alt+F12 - terminal w intellij
-szift+f6 zmiana nazwy wszystkiego
+szift+f6 zmiana nazwy wszystkiego(katalogi itp.)
