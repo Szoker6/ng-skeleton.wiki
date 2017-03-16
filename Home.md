@@ -11,7 +11,9 @@ bootstrap to biblioteka, z gotowymi stylami css, która pozwala szybko ostylowa�
 
 ## Zmienne tekstowe:
 * Zmiana liter na duze: `this.zmienna.toUpperCase()`
-
+## Zmienne
+*`*ngFor="let name of names;`
+zmienna nazwa of
 # Skróty klawiszowe:  
 * Alt+F12 - terminal w intellij  
 * szift+f6 zmiana nazwy wszystkiego(katalogi itp.)  
